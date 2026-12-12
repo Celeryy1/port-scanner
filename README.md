@@ -5,7 +5,7 @@ A simple TCP port scanner written in Python.
 ## Usage
 
 ```text
-python portscan.py
+python portscanner.py
 ```
 
 When prompted, enter:
